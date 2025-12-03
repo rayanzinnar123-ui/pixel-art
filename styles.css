@@ -1,0 +1,46 @@
+.row{
+    display: table-row
+}
+
+.cell{
+    display: table-cell;
+    border: 1px solid #000;
+    width: 40px;
+    height: 40px;
+    background-color: white;
+}
+
+
+#art{
+    display: table;
+    background-color: black;
+    border: 5px solid #000;
+}
+
+.color{
+    width: 40px;
+    height: 40px;
+    border: 1px solid #000;
+    display: inline-block;
+}
+
+#red{
+    background-color: red;
+}
+
+#blue{
+    background-color: blue;
+}
+
+#green{
+    background-color: green;
+}
+
+#yellow{
+    background-color: yellow;
+}
+
+#black{
+    background-color: black;
+}
+
